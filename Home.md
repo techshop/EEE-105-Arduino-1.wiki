@@ -4,10 +4,8 @@ The following should be bought per student:
 
 Item | Cost | Quantity for class | Current stock
 --- | --- | --- | ---
-[Arduino Uno kit](http://www.microcenter.com/product/458576/Uno_Breadboard_Kit) | $14.99 | 1 | ?
-[RGB LED](https://www.sparkfun.com/products/1057) | $1.95 | 1 | ?
+[Arduino Uno kit](https://www.amazon.com/Smraza-Starter-Arduino-Breadboard-Acrylic/dp/B01LX65IK2/ref=sr_1_3?ie=UTF8&qid=1485966056&sr=8-3&keywords=uno+breadboard) | $14.99 | 1 | ?
 [Trimpot 10K](https://www.sparkfun.com/products/9806) | $0.95 | 1 | ?
-[Button 12mm](https://www.sparkfun.com/products/9190) | $0.50 | 1 | ?
-[330 Ohm resistor](https://www.sparkfun.com/products/11507) | $0.95 (pack of 20) | 3 | ?
+[Button 12mm](https://www.amazon.com/Uxcell-a11111400ux0130-Momentary-Tactile-Button/dp/B019I11FI2/ref=sr_1_fkmr1_1?ie=UTF8&qid=1486497403&sr=8-1-fkmr1) | $0.50 | 1 | ?
 
-A [wishlist](https://www.sparkfun.com/wish_lists/132141) has been put together at Sparkfun to buy the loose pieces.
+A [wishlist](https://www.amazon.com/gp/registry/wishlist/1JH3BS3XECA5H/ref=cm_wl_list_o_6?) has been put together at Amazon to make buying all the pieces for this class easier.
